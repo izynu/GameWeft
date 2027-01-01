@@ -1,0 +1,3 @@
+PRE-LAUNCH BLOCKER
+
+Replace PRIVACY_CONTACT_EMAIL_REQUIRED in privacy.html with a monitored email address before publishing the website or submitting Epic brand review. Do not invent an address.
