@@ -1,24 +1,33 @@
-# GameWeft
+# GameWeft website source
 
-Official project website for GameWeft, a Windows game launcher developed by Zynu.
-
-## Website
-
-This repository hosts the static GameWeft project website. It is built with plain HTML and CSS and does not require a package manager or build step.
-
-After the files are pushed, enable GitHub Pages from **Settings → Pages → Deploy from a branch → `main` → `/(root)`**.
-
-The project website should be available at `https://izynu.github.io/GameWeft/` after GitHub Pages finishes publishing.
+This repository contains the static project website for GameWeft, a Windows desktop launcher developed by Zynu.
 
 ## Pages
+- `index.html`: product overview and current development status
+- `privacy.html`: privacy policy draft for the current development build
+- `terms.html`: terms and conditions draft
+- `support.html`: issue reporting and support information
+- `404.html`: not-found page
+- `assets/gameweft-logo.png`: supplied GameWeft logo
+- `assets/favicon-32.png`: favicon made from the supplied logo
+- `styles.css`: shared site styles
 
-- `index.html` — project overview
-- `privacy.html` — privacy policy for the development build
-- `support.html` — support and issue reporting
-- `assets/gameweft-logo.png` — GameWeft logo
+## Design constraints
+The site uses a flat charcoal palette with restrained rose, gold and blue accents. It contains no gradients, pill-shaped controls, testimonials, review scores, fake usage metrics, stock photography, generated illustrations, cursor effects or scroll animations.
 
-## Before Epic brand review
+## Do not launch yet
+Do not enable GitHub Pages or remove the `noindex,nofollow` metadata until every item in `LAUNCH-CHECKLIST.md` is complete. The site must remain unpublished while the custom domain, DNS verification, privacy contact and legal review are incomplete.
 
-Replace the privacy contact placeholder in `site-config.js` with a monitored email address, confirm the privacy policy accurately describes the current launcher build, and publish the required DNS TXT record for a custom domain you control. GitHub Pages hosting on `github.io` does not itself give you DNS control over `github.io`.
+## Epic domain verification
+Epic's ownership process requires a TXT record under a domain whose DNS records the project owner controls. A `github.io` hostname is controlled by GitHub and cannot be used to publish Epic's unique TXT ownership secret. Use a custom domain or delegated subdomain with DNS access. See `EPIC-DOMAIN-VERIFICATION.md`.
 
-Do not commit EOS client secrets, access tokens, passwords, or private configuration to this repository.
+## Before launch
+- Obtain and verify a custom domain with Epic.
+- Connect the verified domain to GitHub Pages and confirm HTTPS.
+- Replace the privacy contact placeholder with a monitored address.
+- Review the privacy policy against the exact application build.
+- Finalize governing-law and dispute-resolution details in the terms.
+- Review all public copy, links and brand assets.
+- Remove `noindex,nofollow` only after publication approval.
+
+Never commit EOS client secrets, passwords, access tokens or private keys to this repository.
