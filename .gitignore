@@ -1,0 +1,5 @@
+# Local drafts and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
